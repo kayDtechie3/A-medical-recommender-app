@@ -1,0 +1,6 @@
+{
+  "name": "AI Suspension Recommender",
+  "description": "Clinical decision-support application assisting authorized healthcare professionals in identifying, evaluating, comparing, and reviewing pharmaceutical suspension formulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
